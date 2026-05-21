@@ -1,0 +1,8 @@
+[Unit]
+Description=Server info agent
+
+[Service]
+Type=oneshot
+User={{ script_user }}
+Group={{ script_group }}
+ExecStart=/usr/bin/python3 {{ script_dest }}

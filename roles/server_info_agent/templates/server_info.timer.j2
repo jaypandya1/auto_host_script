@@ -1,0 +1,11 @@
+[Unit]
+Description=Run server info agent periodically
+
+[Timer]
+OnBootSec={{ run_interval }}
+OnUnitActiveSec={{ run_interval }}
+Unit=server_info.service
+Persistent=true
+
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,7 @@
+---
+- name: Set up server info agent
+  hosts: multipass_vms
+  become: true
+
+  roles:
+    - server_info_agent

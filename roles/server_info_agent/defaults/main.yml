@@ -1,0 +1,17 @@
+---
+# webhook
+webhook_url: "https://webhook.site/97decf31-7248-4fa9-955b-2bc26e166296"
+
+# script
+script_dest: "/opt/server_info/server_info.py"
+script_user: "server_info"
+script_group: "server_info"
+
+# schedule
+run_interval: "5min"
+
+# port to monitor
+monitored_port: 8080
+
+# logs
+log_dir: "/var/log/server_info"

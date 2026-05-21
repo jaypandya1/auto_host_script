@@ -1,0 +1,5 @@
+---
+- name: Restart server_info timer
+  ansible.builtin.systemd:
+    name: server_info.timer
+    state: restarted
